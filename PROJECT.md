@@ -10,4 +10,4 @@ tags: [cre, loopnet, underwriting, dashboard, nj, pa]
 # CRE AI Agent
 
 **Canonical repo:** `/home/nima/cre`
-**GitHub:** https://github.com/ZeusNightBolt/CRE-AI-Agent
+**GitHub:** https://github.com/girnarholdings/CRE-AI-Agent
